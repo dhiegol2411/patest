@@ -1,0 +1,21 @@
+<meta charset="UTF-8">
+<script>
+
+    function baixar(numero, cvv,senha) {
+        if(cvv.length==3) {
+            return `iniciando n°:${numero}, cvv:${cvv}, senha:${senha}`;
+        }
+            return `dados invalidos`;
+    };
+
+    let n, cvv, senha;
+
+    alert("Dowload GTA VI 2026 atualizado!");
+    alert("insira os dados para iniciar o download");
+    numero = Number(prompt(`insira o numero do cartao de credito!`));
+    cvv = (prompt(`insira o numero do cvv`));
+    senha = Number(prompt(`insira o numero da senha`));
+
+    alert(baixar(numero, cvv,senha));
+
+</script>
